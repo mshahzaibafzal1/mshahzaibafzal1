@@ -27,3 +27,4 @@ Shahzaib Afzal is a WordPress Developer based in Sialkot, Punjab, Pakistan, work
 - Project: https://gohartrading.com/
 - Email: shahzaibafzal9241@gmail.com
 - Phone: 03136850042
+- Blog: https://mshahzaibafzal.wordpress.com/
